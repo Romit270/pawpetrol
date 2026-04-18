@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pawpetrol</title>
+    <style>
+        /* Reset default spacing */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Body styling */
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #f79393, #8dd1f3);
+            text-align: center;
+            padding: 30px;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 30px;
+
+            background-image: url(https://img.freepik.com/free-vector/frame-with-dogs-vector-white-background_53876-127700.jpg);
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+
+        /* Heading styles */
+        h4 {
+            font-size: 20px;
+            color: #555;
+        }
+
+        h1 {
+            font-size: 45px;
+            color: #d27e16;
+            margin: 10px 0;
+        }
+
+        p {
+            font-size: 18px;
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            margin: 20px 0;
+            color: #444;
+        }
+
+        /* Image styling */
+        img {
+            margin: 15px;
+            border-radius: 15px;
+            border: 3px solid #ff6f61;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        /* Hover effect */
+        img:hover {
+            transform: scale(1.1);
+            box-shadow: 0 8px 20px rgb(40, 34, 0);
+        }
+
+        /* Link styling */
+        a {
+            text-decoration: none;
+        }
+
+        /* Container */
+        .image-container {
+            position: relative;
+            display: inline-block;
+            overflow: hidden;
+        }
+
+        /* Image */
+        .image-container img {
+            display: block;
+            border-radius: 15px;
+        }
+
+        /* Text (hidden by default) */
+        .image-text {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: transparent;
+            color: rgb(225, 225, 225);
+            text-align: center;
+            padding: 10px 0;
+            font-size: 20px;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            font-weight: bold;
+            font-style: inherit;
+            opacity: 0;
+            /* hidden */
+            transition: opacity 0.3s ease;
+        }
+
+        /* Show text on hover */
+        .image-container:hover .image-text {
+            opacity: 1;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h4><i>welcome to</i></h4>
+        <h1><b><u>Pawpetrol</u></b></h1>
+        <p><i>A premium pet shop for your pet for grooming and many more </i></p>
+        <h2>select your preference </h2>
+    </header>
+
+    <main>
+        <div class="image-container">
+            <a href="dog.html">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzdC7iOH4iRJ9mNE3B_SXCRBScOHlLd_JOIg&s"
+                    alt="dog">
+                <div class="image-text">dog's</div>
+            </a>
+        </div>
+
+        <div class="image-container">
+            <a href="cat.html">
+                <img src="https://t3.ftcdn.net/jpg/07/54/38/16/360_F_754381624_O9sqEZzlzVYYHZzuDG4q4CknwI1lPWBb.jpg"
+                    alt="cat" height="225" width="230">
+                <div class="image-text">cat's</div>
+            </a>
+        </div>
+    </main>
+    <footer>
+        All copy rights are reserved &copy;
+    </footer>
+
+</body>
+
+</html>

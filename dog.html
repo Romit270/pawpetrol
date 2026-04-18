@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pawpetrol - Dog Section</title>
+
+    <link rel="stylesheet" href="dog.css">
+</head>
+
+<body>
+    <header>
+
+        <h1>Dog Section </h1>
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Search for pets, food..." onkeyup="searchItems()">
+        </div>
+        <hr>
+
+        <div>
+            <h3><i>Everything that your good boy needs 🐾</i></h3>
+
+            <p>
+                All handmade and hygienic items are available.
+                No chemical-based or harmful products for your pet.
+            </p>
+        </div>
+    </header>
+
+    <div class="button">
+        <a href="index.html" class="btn">Home</a>
+        <a href="cat.html" class="btn">Cat Section</a>
+        <a href="cart.html" class="btn">🛒 Cart</a>
+    </div>
+    <div class="products">
+
+        <!-- Product 1 -->
+        <div class="card">
+            <img src="https://thumbs.dreamstime.com/b/brown-dog-bone-biscuit-isolated-white-background-64374128.jpg">
+            <h3>Bone Biscuit</h3>
+            <p>Healthy and organic treat for your dog.</p>
+            <span>₹199</span>
+            <button onclick="addToCart('Bone Biscuit', 199)">Add to Cart</button>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXLfF-5d3sDm0-CiUk4GIk01FAFjUtYq8PIg&s">
+            <h3>Pedigree</h3>
+            <p>Vitamin-rich food for dogs.</p>
+            <span>₹250</span>
+            <button onclick="addToCart('Pedigree', 250)">Add to Cart</button>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="card">
+            <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyXvf7jF_e8isZwwF8qGT1ZS5HwOR_bA0UI2yfyMat3g&s">
+            <h3>Dog Bowl</h3>
+            <p>Stainless steel feeding bowl.</p>
+            <span>₹400</span>
+            <button onclick="addToCart('Dog Bowl', 400)">Add to Cart</button>
+        </div>
+
+    </div>
+
+    <!-- JS FILE -->
+    <script src="dog.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
